@@ -8,3 +8,5 @@ Welcome to the shoppingmall wiki!
 ![](https://github.com/nelldkLee/shoppingmall/blob/master/images/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C7.PNG?raw=true)
 ![](https://github.com/nelldkLee/shoppingmall/blob/master/images/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C8.PNG?raw=true)
 ![](https://github.com/nelldkLee/shoppingmall/blob/master/images/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C9.PNG?raw=true)
+![](https://github.com/nelldkLee/shoppingmall/blob/master/images/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C10.PNG?raw=true)
+![](https://github.com/nelldkLee/shoppingmall/blob/master/images/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C11.PNG?raw=true)
